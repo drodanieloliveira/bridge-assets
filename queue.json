@@ -627,10 +627,11 @@
       "dir": "posts/2026-w4/dia28-noite",
       "slides": 6,
       "approved": true,
-      "published": false,
-      "media_id": null,
+      "published": true,
+      "media_id": "18030635147702264",
       "keyword": "MIGRAÇÃO",
-      "caption": "O LSA está migrando para o Google Ads: orçamento semanal vira diário e o histórico não vem junto. Salve tudo antes.\n\nManda MIGRAÇÃO no direct.\n\n#brasileirosnoseua #contractor #remodeling #googleads"
+      "caption": "O LSA está migrando para o Google Ads: orçamento semanal vira diário e o histórico não vem junto. Salve tudo antes.\n\nManda MIGRAÇÃO no direct.\n\n#brasileirosnoseua #contractor #remodeling #googleads",
+      "published_at": "2026-11-23T18:50:38-05:00"
     }
   ]
 }
