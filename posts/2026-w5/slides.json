@@ -1,0 +1,1019 @@
+[
+ {
+  "dia": 29,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "A água secou. O estrago, não.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "ALERTA",
+       "time": "27/11",
+       "text": "Estado de emergência em New Jersey"
+      },
+      {
+       "app": "NOTÍCIA",
+       "time": "CBS News",
+       "text": "Mais de 800 mil sem luz no pico da tempestade",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Na tempestade de Thanksgiving, NJ ficou em estado de emergência e cidades da costa tiveram enchente forte (CBS News, 27/11)."
+   },
+   {
+    "t": "Porão, garagem e térreo molhados escondem problema:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Piso"
+      },
+      {
+       "icon": "tool",
+       "label": "Drywall"
+      },
+      {
+       "icon": "shield",
+       "label": "Rodapé e porta"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Mande hoje para os clientes antigos da região:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Mark, after this week's flooding I'm doing water-damage checks. Photos + written estimate. Want me to stop by?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Yes, our basement got wet.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Seguro e indenização quem decide é a seguradora. Você entrega avaliação honesta, com foto e por escrito.",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Foto com data",
+      "Orçamento por escrito",
+      "Sem prometer cobertura"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda UMIDADE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 29,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Suas estrelas sumiram do mapa? Não apague nada.",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "house cleaning near me",
+     "results": [
+      {
+       "name": "Sua empresa",
+       "stars": 0,
+       "meta": "No reviews",
+       "hl": true
+      },
+      {
+       "name": "Concorrente A",
+       "stars": 5,
+       "meta": "reviews visíveis"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Desde 26/11, algumas empresas aparecem com “No reviews” nos 3 primeiros do mapa (Search Engine Roundtable)."
+   },
+   {
+    "t": "Mas ao abrir o perfil, as avaliações estão lá. O Google ainda não explicou.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "pin",
+       "title": "No mapa",
+       "text": "“No reviews”."
+      },
+      {
+       "icon": "star",
+       "title": "No perfil",
+       "text": "Reviews no lugar.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que NÃO fazer agora:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Apagar e recriar o perfil",
+      "Mudar o nome da empresa",
+      "Pedir para cliente postar de novo"
+     ]
+    }
+   },
+   {
+    "t": "Tire print com data e continue pedindo review a cada cliente nova.",
+    "v": {
+     "kind": "stars",
+     "score": "Continue",
+     "label": "cada limpeza = um pedido de review"
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o passo a passo para conferir o seu?",
+    "s": "Manda MAPA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 30,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Cancelou por causa da tempestade? Não perca a cliente.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "SMS",
+       "time": "sexta",
+       "text": "Sorry, we lost power. Can we cancel today?"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Na noite de Thanksgiving, mais de 800 mil casas e empresas ficaram sem luz no Leste (CBS News). Cancelamento é normal nessa semana."
+   },
+   {
+    "t": "O erro é esperar a cliente chamar de novo.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Esperar",
+       "text": "Ela esquece."
+      },
+      {
+       "icon": "phone",
+       "title": "Oferecer",
+       "text": "Ela escolhe.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Responda no mesmo dia com 2 opções:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "So sorry about the storm! I can come Tuesday 10am or Thursday 1pm. Which works?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Thursday, thank you!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Dê prioridade a quem cancelou pelo tempo e anote quem ficou sem data.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      1,
+      3
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda RETOMAR no direct"
+   }
+  ]
+ },
+ {
+  "dia": 30,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Ligação contada não é obra fechada.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "GOOGLE ADS",
+       "time": "ex.",
+       "text": "20 agendamentos este mês"
+      },
+      {
+       "app": "SUA AGENDA",
+       "time": "ex.",
+       "text": "Obras fechadas: ?",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Segundo a ajuda do Google Ads (resumo da L3ad Solutions, 23/11), a meta “Book Appointment” junta agendamento no site, por parceiro e ligação do anúncio."
+   },
+   {
+    "t": "Uma ligação conta se passar do tempo mínimo configurado. Pode ser só cotação.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "phone",
+       "title": "Para o Google",
+       "text": "Agendamento."
+      },
+      {
+       "icon": "tool",
+       "title": "Para você",
+       "text": "Talvez nada.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Se essa meta comanda os lances, o Google busca mais ligação, não mais obra."
+   },
+   {
+    "t": "Confira na sua conta:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Quais metas estão ativas",
+      "Tempo mínimo de ligação",
+      "Comparar com obras fechadas no mês"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist das metas?",
+    "s": "Manda METAS no direct"
+   }
+  ]
+ },
+ {
+  "dia": 31,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Dezembro decide parte do seu imposto.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      31
+     ]
+    }
+   },
+   {
+    "t": "O IRS já publicou os números de 2027 (IR-2026-133, 5/11). Leve isso ao seu contador agora, não em abril."
+   },
+   {
+    "t": "Seção 179 (abater equipamento comprado) em 2027:",
+    "v": {
+     "kind": "bignum",
+     "n": "$2,64 mi",
+     "label": "limite anual · SUV até US$ 33.100 (IRS)"
+    }
+   },
+   {
+    "t": "Dedução padrão de 2027: US$ 16.600 (solteiro) e US$ 33.200 (casado declarando junto).",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Solteiro",
+       "text": "US$ 16.600"
+      },
+      {
+       "icon": "heart",
+       "title": "Casado",
+       "text": "US$ 33.200",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "4 perguntas para o contador:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Compro a ferramenta agora ou em janeiro?",
+      "Quanto separo por trimestre?",
+      "Meus recibos estão em ordem?",
+      "LLC ou S-Corp: estou certo?"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a lista pronta para levar?",
+    "s": "Manda RECIBOS no direct"
+   }
+  ]
+ },
+ {
+  "dia": 31,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "A festa acaba. A folha de pinheiro, não.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "46%",
+     "label": "acham folha de pinheiro 3 semanas ou mais depois (The Maids, 2026)"
+    }
+   },
+   {
+    "t": "Pesquisa da The Maids com 2.311 americanos: quem tem árvore natural ainda acha folha de pinheiro semanas depois do Natal."
+   },
+   {
+    "t": "Depois do Natal, a casa demora mais para voltar:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Thanksgiving",
+       "text": "12% levam 4+ dias."
+      },
+      {
+       "icon": "star",
+       "title": "Natal",
+       "text": "34% levam 4+ dias.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Monte o pacote pós-Natal:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Cozinha (a que mais sofre: 54%)",
+      "Chão e folhas de pinheiro",
+      "Quarto de hóspede"
+     ]
+    }
+   },
+   {
+    "t": "Ofereça agora as datas de 26 a 31. Quem reserva primeiro escolhe.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o modelo do pacote pós-Natal?",
+    "s": "Manda ÁRVORE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 32,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Seu perfil do Google foi suspenso. E agora?",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "house cleaning near me",
+     "results": [
+      {
+       "name": "Concorrente A",
+       "stars": 5,
+       "meta": "aparece"
+      },
+      {
+       "name": "Sua empresa",
+       "stars": 0,
+       "meta": "suspensa · fora do mapa",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Perfil suspenso: você some da busca e do mapa até resolver. Cada dia fora é cliente indo para outra."
+   },
+   {
+    "t": "Desde 24/11, o recurso é um formulário só, com envio de provas dentro dele.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Antes",
+       "text": "Várias etapas."
+      },
+      {
+       "icon": "check",
+       "title": "Agora",
+       "text": "Um formulário.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Separe antes de abrir (exemplos):",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Licença ou registro da empresa",
+      "Conta no nome da empresa",
+      "Foto do carro ou uniforme com o nome"
+     ]
+    }
+   },
+   {
+    "t": "Não crie perfil novo enquanto o recurso corre. Isso costuma piorar."
+   },
+   {
+    "t": "cta",
+    "h": "Quer a lista do que separar?",
+    "s": "Manda RECURSO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 32,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "7,21%: alívio pequeno, decisão grande.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "7,21%",
+     "label": "hipoteca de 30 anos em 25/11 · 6,23% há um ano (Freddie Mac)"
+    }
+   },
+   {
+    "t": "O juro caiu um pouco na semana (de 7,28%), mas segue bem acima de um ano atrás."
+   },
+   {
+    "t": "Dois clientes diferentes:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Reforma inteira",
+       "text": "Ainda acha caro financiar."
+      },
+      {
+       "icon": "tool",
+       "title": "Reparo urgente",
+       "text": "Não espera juro nenhum.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Monte o orçamento em fases:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Fase 1: o problema urgente",
+      "Fase 2: com data sugerida",
+      "Preço de cada fase separado"
+     ]
+    }
+   },
+   {
+    "t": "Fase 1 bem feita é o que traz a fase 2 e a indicação do vizinho."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o modelo de orçamento em fases?",
+    "s": "Manda DIVIDIR no direct"
+   }
+  ]
+ },
+ {
+  "dia": 33,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Choveu e ventou. 4 lugares para olhar na casa.",
+    "s": "",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Telhado"
+      },
+      {
+       "icon": "tool",
+       "label": "Calha"
+      },
+      {
+       "icon": "search",
+       "label": "Porão"
+      }
+     ]
+    }
+   },
+   {
+    "t": "1. Calha e condutor: entupidos jogam água na fundação."
+   },
+   {
+    "t": "2. Rufo e beiral do telhado: é onde o vento levanta e a goteira começa.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Goteira",
+       "text": "Aparece depois."
+      },
+      {
+       "icon": "search",
+       "title": "Vistoria",
+       "text": "Acha antes.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "3. Janelas e portas do lado do vento: marca de água no batente."
+   },
+   {
+    "t": "4. Porão: umidade ou água parada. Tire foto com data de tudo.",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Calha e condutor",
+      "Rufo e beiral",
+      "Janelas e portas",
+      "Porão"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer esse checklist em inglês para os clientes?",
+    "s": "Manda CALHA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 33,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "O botão de agendar do seu perfil leva para quem?",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "house cleaning near me",
+     "results": [
+      {
+       "name": "Sua empresa",
+       "stars": 5,
+       "meta": "Book online → site parceiro?",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O Google vinha colocando botão de agendamento sozinho, às vezes levando para site de terceiros."
+   },
+   {
+    "t": "Desde 23/11, o dono escolhe no painel quais parceiros de agendamento aparecem.",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "PERFIL DO GOOGLE",
+       "time": "23/11",
+       "text": "You now choose which booking links appear on Google."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Confira hoje:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Abrir o painel do perfil",
+      "Ver links de agendamento",
+      "Desligar o que não é seu"
+     ]
+    }
+   },
+   {
+    "t": "O certo: o botão leva para o seu link ou para o seu telefone.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "search",
+       "title": "Parceiro",
+       "text": "Cliente se perde."
+      },
+      {
+       "icon": "phone",
+       "title": "Você",
+       "text": "Cliente chega.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o passo a passo no painel?",
+    "s": "Manda PARCEIRO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 34,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Chuva + visita = entrada suja no dia seguinte.",
+    "s": "",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Visita"
+      },
+      {
+       "icon": "clock",
+       "label": "Chuva"
+      },
+      {
+       "icon": "check",
+       "label": "Reset"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Dezembro tem chuva, festa e família entrando e saindo. Entrada, piso e tapete sofrem primeiro."
+   },
+   {
+    "t": "Ofereça um reset rápido antes ou depois dos encontros:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Entrada e tapete",
+      "Piso da sala",
+      "Cozinha"
+     ]
+    }
+   },
+   {
+    "t": "Por texto, para as clientes fixas:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Linda! Hosting this month? I can add a quick entry + floors + kitchen reset the day after. Want a spot?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Yes, Dec 13th please.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Quem responde primeiro escolhe o horário.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      12,
+      13,
+      19,
+      20
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda TAPETE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 34,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Você estava na obra. O telefone tocou. O Google cobrou.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "CHAMADA PERDIDA",
+       "time": "14:12",
+       "text": "Novo cliente · 25 s na linha"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Desde 1/10, no LSA, ligação perdida no seu horário de atendimento pode virar lead cobrado se o cliente ficar mais de 20 segundos na linha."
+   },
+   {
+    "t": "Antes e agora:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Antes",
+       "text": "Não atendeu, não pagou."
+      },
+      {
+       "icon": "phone",
+       "title": "Agora",
+       "text": "Pode pagar mesmo sem atender.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que salva: ligar de volta em até 15 dias faz cobrar uma vez só (Google).",
+    "v": {
+     "kind": "bignum",
+     "n": "15 dias",
+     "label": "prazo para retornar e pagar um lead só"
+    }
+   },
+   {
+    "t": "Ajuste hoje:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Horário do anúncio = horário em que alguém atende",
+      "Pausar em feriado",
+      "Retornar toda chamada perdida"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist do horário certo?",
+    "s": "Manda TOQUE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 35,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Depois da tempestade, ele liga para 3. Quem responde primeiro?",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "water damage repair near me",
+     "results": [
+      {
+       "name": "Contractor A",
+       "stars": 5,
+       "meta": "respondeu em 1 dia"
+      },
+      {
+       "name": "Sua empresa",
+       "stars": 5,
+       "meta": "respondeu em 1 hora",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Depois de tempestade, o homeowner quer resolver rápido e pede orçamento para mais de uma empresa."
+   },
+   {
+    "t": "Responda em minutos, mesmo que seja só para marcar a visita:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi, I got your message. I can come Monday 9am or Tuesday 4pm to check the damage. Which works?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Monday works.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Na visita, deixe tudo claro:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Fotos do que viu",
+      "Orçamento por escrito",
+      "Data de início"
+     ]
+    }
+   },
+   {
+    "t": "Poste no seu perfil do Google uma foto real do serviço com o nome da cidade."
+   },
+   {
+    "t": "cta",
+    "h": "Quer as mensagens prontas em inglês?",
+    "s": "Manda AGILIDADE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 35,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Depois da festa, a cozinha é a primeira a pedir socorro.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "54%",
+     "label": "apontam a cozinha como o cômodo que mais sofre (The Maids, 2026)"
+    }
+   },
+   {
+    "t": "Forno, fogão, geladeira e bancada: é ali que a festa deixa marca."
+   },
+   {
+    "t": "Crie um serviço com nome e escopo claros:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Forno e fogão",
+      "Geladeira por dentro",
+      "Bancada e armários por fora"
+     ]
+    }
+   },
+   {
+    "t": "Duas datas que vendem sozinhas:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Antes",
+       "text": "Cozinha pronta para cozinhar."
+      },
+      {
+       "icon": "heart",
+       "title": "Depois",
+       "text": "Cozinha de volta ao normal.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Ofereça primeiro para as clientes que recebem a família.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      21,
+      22,
+      23,
+      26,
+      27
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o escopo pronto em inglês?",
+    "s": "Manda COZINHA no direct"
+   }
+  ]
+ }
+]
