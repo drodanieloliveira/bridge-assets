@@ -1,0 +1,1034 @@
+[
+ {
+  "dia": 36,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "5 horas arrumando a casa antes do Natal. Ela ou você?",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "40%+",
+     "label": "dos anfitriões gastam 5 horas ou mais (The Maids, 2026)"
+    }
+   },
+   {
+    "t": "A pesquisa ouviu 2.311 americanos. Muita anfitriã chega à própria festa já cansada."
+   },
+   {
+    "t": "O Natal cai numa sexta. Sua janela é de 14 a 23:",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23
+     ]
+    }
+   },
+   {
+    "t": "Não pergunte “quer faxina?”. Ofereça duas datas:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Susan! Hosting this Christmas? I have Tuesday, Dec 15 or Thursday, Dec 17 open. Would either work?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Thursday, please!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "A ordem de quem chamar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Clientes fixas",
+      "Quem limpou uma vez este ano",
+      "Quem pediu preço e não fechou"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda DEZEMBRO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 36,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Armário importado ou feito nos EUA? Em janeiro, a conta muda.",
+    "s": "",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Até 31/12",
+       "text": "Tarifa de 25%."
+      },
+      {
+       "icon": "home",
+       "title": "1º/1/2027",
+       "text": "Marcada para 50%.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "A alta vale para armário de cozinha e vanity importados (Federal Register). Países com acordo pagam menos."
+   },
+   {
+    "t": "Tarifa não é preço final. Ela incide sobre a importação, então o armário não dobra de preço por isso."
+   },
+   {
+    "t": "Compare as origens:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "search",
+       "title": "Importado",
+       "text": "Pode subir. Confirme o preço."
+      },
+      {
+       "icon": "home",
+       "title": "Feito nos EUA",
+       "text": "Fora dessa tarifa. Compare prazo.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Mostre as opções ao cliente por escrito:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Preço de cada opção",
+      "Prazo de entrega",
+      "Até quando o preço vale"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o modelo de comparação?",
+    "s": "Manda TARIFA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 37,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Pagou pelo lead. O número não existe.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "NOVO LEAD",
+       "time": "14:05 · ex.",
+       "text": "Kitchen remodel · pediu orçamento"
+      },
+      {
+       "app": "CHAMADA",
+       "time": "14:09 · ex.",
+       "text": "The number you dialed is not in service",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Você para a obra, liga e cai em número errado. E o anúncio já cobrou."
+   },
+   {
+    "t": "No Google Ads, o formulário da campanha de Pesquisa pode exigir um código por SMS.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "phone",
+       "title": "Sem código",
+       "text": "Qualquer número entra."
+      },
+      {
+       "icon": "shield",
+       "title": "Com código",
+       "text": "Só entra quem confirma.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Onde fica, no formulário de lead:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Contact information",
+      "Name e Phone number",
+      "Require phone number verification"
+     ]
+    }
+   },
+   {
+    "t": "O Google avisa: a quantidade e o custo por lead podem mudar. Teste e compare visitas marcadas, não só leads."
+   },
+   {
+    "t": "cta",
+    "h": "Quer ver onde ativar?",
+    "s": "Manda FILTRO no direct",
+    "theme": "navy"
+   }
+  ]
+ },
+ {
+  "dia": 37,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Ela não quer ligar. Quer mandar texto.",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "house cleaning near me",
+     "results": [
+      {
+       "name": "Sua empresa",
+       "stars": 5,
+       "meta": "Call · Message",
+       "hl": true
+      },
+      {
+       "name": "Concorrente A",
+       "stars": 5,
+       "meta": "só Call"
+      }
+     ]
+    }
+   },
+   {
+    "t": "O Google Maps mostra um botão Message ao lado do Call, em iPhone e Android (Search Engine Roundtable, 6/11)."
+   },
+   {
+    "t": "Para ativar no seu perfil:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Edit profile → Contact",
+      "Chat → Text message",
+      "Número que recebe SMS"
+     ]
+    }
+   },
+   {
+    "t": "Não apareceu? O Google só libera em algumas regiões e perfis. Não é erro seu."
+   },
+   {
+    "t": "Só ative se alguém for responder. Deixe a primeira resposta pronta:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi, do you clean 3-bedroom homes?",
+       "time": "ex."
+      },
+      {
+       "text": "Hi! Yes, we do. What's your zip code, and is this one-time or recurring?",
+       "time": "SMS · ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a primeira resposta pronta?",
+    "s": "Manda SMS no direct"
+   }
+  ]
+ },
+ {
+  "dia": 38,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Paga sua ajudante com 1099 em New Jersey? Não basta.",
+    "s": "",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "check",
+       "title": "1099, LLC ou seguro",
+       "text": "Sozinhos, não bastam."
+      },
+      {
+       "icon": "shield",
+       "title": "3 testes",
+       "text": "Precisa passar em todos.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Desde 1º/10, a regra de NJ detalha quem é funcionária e quem é autônoma. O estado cita housecleaning entre os setores com mais erro (NJDOL)."
+   },
+   {
+    "t": "Para ser autônoma, ela precisa dos três:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Trabalha sem você controlar o como",
+      "Serviço fora da sua atividade normal ou fora dos seus locais de trabalho",
+      "Tem negócio próprio de verdade"
+     ]
+    }
+   },
+   {
+    "t": "Quem prova é você. A multa por pessoa vai até:",
+    "v": {
+     "kind": "bignum",
+     "n": "US$ 250",
+     "label": "na 1ª violação · até US$ 1.000 nas seguintes, fora outros valores (NJDOL)"
+    }
+   },
+   {
+    "t": "Fale com contador ou advogado antes de janeiro. Isto é informação geral, não conselho jurídico. Em outro estado, a regra pode ser outra."
+   },
+   {
+    "t": "cta",
+    "h": "Quer as perguntas para levar ao contador?",
+    "s": "Manda EQUIPE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 38,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Connecticut: o GC vai responder pelo salário da sua equipe.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro de 2027",
+     "days": 31,
+     "marked": [
+      1
+     ]
+    }
+   },
+   {
+    "t": "Em contratos de construção feitos a partir de 1º/1/2027, o GC responde pelo salário que o sub não pagar."
+   },
+   {
+    "t": "O que pode chegar até você (recomendação de advogados aos GCs, não exigência da lei):",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "search",
+       "label": "Comprovante de payroll"
+      },
+      {
+       "icon": "shield",
+       "label": "Cláusula de retenção"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Deixe pronto antes de pedirem:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Payroll em dia",
+      "Horas anotadas por pessoa",
+      "Comprovantes separados por obra"
+     ]
+    }
+   },
+   {
+    "t": "Reforma na casa onde o dono mora fica fora dessa regra (Pullman & Comley). Informação geral, não é conselho jurídico.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "tool",
+       "title": "Sub do GC",
+       "text": "Mais papel."
+      },
+      {
+       "icon": "home",
+       "title": "Direto com o dono",
+       "text": "Cliente seu.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a lista de documentos?",
+    "s": "Manda PAPELADA no direct",
+    "theme": "navy"
+   }
+  ]
+ },
+ {
+  "dia": 39,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Seu orçamento de cozinha tem data para vencer?",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "ORÇAMENTO",
+       "time": "10/12 · ex.",
+       "text": "Kitchen remodel · cabinets included"
+      },
+      {
+       "app": "FORNECEDOR",
+       "time": "5/1 · ex.",
+       "text": "New price on your cabinet line",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Cliente aprova em janeiro, mas o preço do armário era de dezembro. Sem validade escrita, a diferença pode sair do seu bolso."
+   },
+   {
+    "t": "Pedir em dezembro não garante a tarifa de dezembro:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Data do pedido",
+       "text": "Não é a que conta."
+      },
+      {
+       "icon": "pin",
+       "title": "Entrada no país",
+       "text": "É a que conta.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Pergunte hoje ao fornecedor:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Where is this line made?",
+      "Is it in stock in the US?",
+      "How long is this price good for?"
+     ]
+    }
+   },
+   {
+    "t": "E escreva no orçamento uma linha como esta:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Cabinet price valid until [date]. After that, we'll confirm the new price with you before ordering.",
+       "time": "exemplo",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer as perguntas e a frase prontas?",
+    "s": "Manda VALIDADE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 39,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Ela quer sentar à mesa. Não esfregar o fogão.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "36%",
+     "label": "passam mais tempo limpando do que convivendo nas festas (The Maids, 2026)"
+    }
+   },
+   {
+    "t": "Não venda “faxina”. Venda chegar na noite do dia 24 com a casa pronta."
+   },
+   {
+    "t": "Muda a frase, muda o que ela compra:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "“Faço faxina”",
+       "text": "Ela compara preço."
+      },
+      {
+       "icon": "heart",
+       "title": "“Casa pronta para a ceia”",
+       "text": "Ela imagina a noite.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que entra no pacote:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Cozinha",
+      "Banheiro das visitas",
+      "Quarto de hóspede",
+      "Chão da sala"
+     ]
+    }
+   },
+   {
+    "t": "Em inglês, simples assim:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "I'll get the house ready so you can enjoy Christmas Eve with your family.",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "That's exactly what I need.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a oferta pronta em inglês?",
+    "s": "Manda MESA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 40,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Sua cliente vai viajar no Natal. Não perca a visita.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "SMS",
+       "time": "ex.",
+       "text": "We'll be away Dec 22–28, so let's skip that week."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Casa vazia não precisa ser semana perdida. Pode ser o melhor dia para o serviço pesado."
+   },
+   {
+    "t": "Troque o “pular” por uma opção:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Have a great trip! Want me to do a deep clean while you're away, so you come home to a fresh house?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Oh, I'd love that!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de entrar, combine por escrito:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Chave ou código e alarme",
+      "Dia e hora da visita",
+      "O que não deve ser mexido"
+     ]
+    }
+   },
+   {
+    "t": "Ao terminar, mande prova de cuidado:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "camera",
+       "label": "Foto do serviço"
+      },
+      {
+       "icon": "shield",
+       "label": "Porta trancada"
+      },
+      {
+       "icon": "check",
+       "label": "Aviso por texto"
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem e o checklist?",
+    "s": "Manda CHAVE no direct",
+    "theme": "navy"
+   }
+  ]
+ },
+ {
+  "dia": 40,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Suas obras de 2026 estão presas no rolo da câmera.",
+    "s": "",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "camera",
+       "title": "No celular",
+       "text": "Só você vê."
+      },
+      {
+       "icon": "search",
+       "title": "No perfil do Google",
+       "text": "O homeowner vê.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O cliente de janeiro vai olhar suas fotos antes de ligar. Use a semana mais lenta para organizar."
+   },
+   {
+    "t": "Escolha 5 obras do ano. De cada uma:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "1 foto de antes",
+      "1 foto de depois",
+      "1 detalhe do acabamento"
+     ]
+    }
+   },
+   {
+    "t": "Na legenda, diga o serviço e a cidade:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Bathroom remodel in Framingham, MA: new tile, vanity and walk-in shower.",
+       "time": "exemplo",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Peça autorização ao dono da casa. E nada de número da casa, placa de carro ou rosto na foto."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o passo a passo?",
+    "s": "Manda PORTFÓLIO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 41,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Obra parada no Natal sem aviso vira cliente irritado.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "SMS",
+       "time": "28/12 · ex.",
+       "text": "Hi, is anyone coming today?"
+      },
+      {
+       "app": "SMS",
+       "time": "29/12 · ex.",
+       "text": "Hello??",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Parar nas festas é normal. O que incomoda o homeowner é descobrir sozinho."
+   },
+   {
+    "t": "Avise agora os dias sem equipe (exemplo):",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      24,
+      25,
+      26,
+      27,
+      31
+     ]
+    }
+   },
+   {
+    "t": "Uma mensagem resolve:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Tom, our crew will be off Dec 24–27 and Dec 31–Jan 3. We're back Monday, Jan 4, starting with the tile.",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Thanks for letting me know!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de parar, deixe a casa em ordem:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Área limpa e segura",
+      "Água e energia conferidas",
+      "Contato para emergência"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda CRONOGRAMA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 41,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Antes de buscar cliente nova, chame quem já te conhece.",
+    "s": "",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "search",
+       "title": "Cliente nova",
+       "text": "Ainda vai te pesquisar."
+      },
+      {
+       "icon": "heart",
+       "title": "Cliente antiga",
+       "text": "Já abriu a porta para você.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Abra seu celular e procure quem limpou com você em 2026 e não voltou."
+   },
+   {
+    "t": "Separe em três listas:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Limpou uma vez só",
+      "Era fixa e parou",
+      "Pediu preço e sumiu"
+     ]
+    }
+   },
+   {
+    "t": "Mensagem curta, sem cobrar:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Karen! I cleaned your home last spring. I have a couple of openings before the holidays. Want one?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Perfect timing!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Não respondeu? Um lembrete em janeiro e só. E se ela pedir para parar, pare.",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "label": "1 mensagem"
+      },
+      {
+       "icon": "clock",
+       "label": "1 lembrete"
+      },
+      {
+       "icon": "check",
+       "label": "Fim"
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer as 3 mensagens prontas?",
+    "s": "Manda VOLTAR no direct",
+    "theme": "navy"
+   }
+  ]
+ },
+ {
+  "dia": 42,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "O Google diz “Open”. Você está na ceia.",
+    "s": "",
+    "v": {
+     "kind": "search",
+     "query": "house cleaning near me",
+     "results": [
+      {
+       "name": "Sua empresa",
+       "stars": 5,
+       "meta": "Open · 24 de dezembro",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "A cliente nova liga, ninguém atende, e ela chama a próxima da lista."
+   },
+   {
+    "t": "Use o horário especial do perfil. Ele muda só os dias que você escolher:",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      24,
+      25,
+      31
+     ]
+    }
+   },
+   {
+    "t": "Passo a passo:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Abra seu perfil da empresa",
+      "Edite o horário",
+      "Em Special hours, marque fechado ou o horário reduzido"
+     ]
+    }
+   },
+   {
+    "t": "Inclua 1º de janeiro. E deixe uma resposta para quem chamar:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Happy holidays! We're closed today and will text you back on Monday.",
+       "time": "SMS · ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o passo a passo?",
+    "s": "Manda ABERTO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 42,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Imagine começar janeiro com visita marcada.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro de 2027",
+     "days": 31,
+     "marked": [
+      5,
+      6,
+      7,
+      12,
+      14
+     ]
+    }
+   },
+   {
+    "t": "Parte dessas visitas pode estar nos orçamentos que você mandou em 2026 e nunca mais cobrou."
+   },
+   {
+    "t": "Silêncio nem sempre é “não”:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "“Não respondeu”",
+       "text": "Você desiste."
+      },
+      {
+       "icon": "phone",
+       "title": "“Ainda quer fazer?”",
+       "text": "Você descobre.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Mande uma pergunta fácil de responder:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Mike, are you still thinking about the bathroom? I'm booking January visits: Jan 5 or Jan 7?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Yes! Jan 7 works.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de mandar, confira:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "O preço do material ainda vale?",
+      "Você tem equipe na data?",
+      "Dá para dividir em fases?"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem de retorno pronta?",
+    "s": "Manda RETORNO no direct"
+   }
+  ]
+ }
+]
