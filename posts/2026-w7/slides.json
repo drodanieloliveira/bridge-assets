@@ -1,0 +1,1030 @@
+[
+ {
+  "dia": 43,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Depois do vento, vem a busca.",
+    "s": "O homeowner vai achar você?",
+    "v": {
+     "kind": "search",
+     "query": "roof repair near me",
+     "results": [
+      {
+       "name": "Concorrente A",
+       "stars": 5,
+       "meta": "Open now · storm repairs"
+      },
+      {
+       "name": "Sua empresa?",
+       "stars": 0,
+       "meta": "telefone e horário certos?",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Segunda à noite e terça: vento forte na costa de MA, chuva pesada em NJ e CT.",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "PREVISÃO",
+       "time": "14–15/12",
+       "text": "MA: rajadas de 50 mph ou mais na costa (WCVB)"
+      },
+      {
+       "app": "PREVISÃO",
+       "time": "14–15/12",
+       "text": "NJ e CT: 1 a 2 polegadas de chuva (FOX 5 NY)",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Depois do vento, aparece o serviço:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Telha"
+      },
+      {
+       "icon": "tool",
+       "label": "Calha"
+      },
+      {
+       "icon": "shield",
+       "label": "Cerca"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Hoje, no seu perfil do Google:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Telefone e horário certos",
+      "Serviços de reparo listados (só o que você faz)",
+      "Post com foto real: “Storm repairs in [cidade]”"
+     ]
+    }
+   },
+   {
+    "t": "E alguém atendendo o telefone na terça. Quem responde primeiro leva a visita.",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi, a branch took down part of my gutter. Can someone come today?",
+       "time": "ex."
+      },
+      {
+       "text": "Yes! I can stop by at 2pm. What's the address?",
+       "time": "SMS · ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist do perfil?",
+    "s": "Manda VENDAVAL no direct"
+   }
+  ]
+ },
+ {
+  "dia": 43,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Chuva forte amanhã. E a cliente pergunta se cancela.",
+    "s": "Você sabe o que responder?",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "SMS",
+       "time": "seg 19:40",
+       "text": "Hi, with the storm tomorrow, should we cancel?"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Avisar antes é melhor que desmarcar em cima da hora. Quem escolhe a nova data é você."
+   },
+   {
+    "t": "Mande hoje, por texto:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Sarah! Heavy rain is expected tomorrow. To keep everyone safe, can we move your cleaning to Thursday or Friday?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Friday works, thanks for the heads up!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Ofereça 2 dias. Nunca “quando você puder”.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      17,
+      18
+     ]
+    }
+   },
+   {
+    "t": "Depois da chuva, a casa precisa mais de você. Ofereça o reforço:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Entrada"
+      },
+      {
+       "icon": "shield",
+       "label": "Tapete"
+      },
+      {
+       "icon": "check",
+       "label": "Piso"
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer as mensagens prontas em inglês?",
+    "s": "Manda TEMPORAL no direct"
+   }
+  ]
+ },
+ {
+  "dia": 44,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Tem 1 ajudante na folha em Connecticut? Em 1º de janeiro isso muda.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro de 2027",
+     "days": 31,
+     "marked": [
+      1
+     ]
+    }
+   },
+   {
+    "t": "A lei de sick leave pago de CT passa a valer para empresa pequena:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Até 2026",
+       "text": "Só empresa com 11 ou mais funcionários."
+      },
+      {
+       "icon": "check",
+       "title": "Em 2027",
+       "text": "Empresa com 1 ou mais funcionários.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "A regra:",
+    "v": {
+     "kind": "bignum",
+     "n": "1h",
+     "label": "de folga paga a cada 30 horas trabalhadas · até 40h por ano (CT DOL)"
+    }
+   },
+   {
+    "t": "Acumula desde o 1º dia e pode usar depois de 120 dias. Vale para doença dela ou da família e consulta preventiva. E você não pode exigir atestado."
+   },
+   {
+    "t": "O que preparar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Cartaz em inglês e espanhol",
+      "Aviso por escrito para a equipe",
+      "Conversa com o contador: quem é funcionária e quem é 1099"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o link oficial e o resumo?",
+    "s": "Manda LICENÇA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 44,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Cliente travou por causa do juro? Mude a oferta, não o preço.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "+0,25",
+     "label": "Fed subiu os juros em 9/12 · faixa de 4% a 4,25%"
+    }
+   },
+   {
+    "t": "O prime dos bancos subiu junto. E o HELOC acompanha o prime.",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "FREDDIE MAC",
+       "time": "10/12",
+       "text": "Hipoteca de 30 anos: 7,23%"
+      },
+      {
+       "app": "HÁ UM ANO",
+       "time": "dez/2025",
+       "text": "6,22%",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O homeowner sente no bolso e segura a decisão. O orçamento fica na gaveta."
+   },
+   {
+    "t": "Duas formas de mandar o mesmo orçamento:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Tudo de uma vez",
+       "text": "Um número grande. O cliente adia."
+      },
+      {
+       "icon": "check",
+       "title": "Em etapas",
+       "text": "O urgente agora, o resto depois.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Mande o follow-up por texto:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Mike, I know rates went up this month. We can split the project and start with the leak repair first. Want an updated option?",
+       "time": "SMS · ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o texto do follow-up pronto?",
+    "s": "Manda JURO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 45,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Tem um botão de WhatsApp no seu site. Você não colocou.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "BARRA NO TOPO DO SITE",
+       "time": "ex.",
+       "text": "Ligar · WhatsApp · Formulário"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Recurso novo do Google Ads (beta, dezembro): no app do Google, quem chega pelo anúncio vê uma barra em cima do seu site."
+   },
+   {
+    "t": "Ela mostra uma ação, e vem ligada por padrão. O problema:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "phone",
+       "title": "Ligar",
+       "text": "O homeowner liga na hora.",
+       "hl": true
+      },
+      {
+       "icon": "clock",
+       "title": "WhatsApp",
+       "text": "Americano não usa. Ninguém chama."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Para ajustar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Admin",
+      "Configurações da conta",
+      "Featured actions",
+      "Deixe só o que você responde rápido"
+     ]
+    }
+   },
+   {
+    "t": "Não é para desligar tudo. É para mandar o cliente para o canal que você atende."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o passo a passo com print?",
+    "s": "Manda ATALHO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 45,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Quanto custa uma limpeza em 2026?",
+    "s": "Antes do preço de 2027, olhe o mercado.",
+    "v": {
+     "kind": "bignum",
+     "n": "140–210",
+     "label": "US$ por limpeza padrão no Nordeste dos EUA (Housecall Pro, 12 meses até set/2026)"
+    }
+   },
+   {
+    "t": "Limpeza de mudança, na mesma região:",
+    "v": {
+     "kind": "bignum",
+     "n": "205–425",
+     "label": "US$ por limpeza de mudança · Nordeste dos EUA (Housecall Pro)"
+    }
+   },
+   {
+    "t": "No Taskrabbit, agosto de 2026:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "pin",
+       "title": "Boston",
+       "text": "US$ 58/h por pessoa · média de US$ 205 por limpeza"
+      },
+      {
+       "icon": "pin",
+       "title": "Miami",
+       "text": "US$ 44/h por pessoa · média de US$ 192 por limpeza"
+      }
+     ]
+    }
+   },
+   {
+    "t": "E a própria Housecall Pro avisa: empresa que fatura direto costuma cobrar mais que a média do app."
+   },
+   {
+    "t": "Não é para copiar a tabela. É para saber onde você está:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Quanto você cobra numa casa de 3 quartos?",
+      "Está abaixo da faixa da sua região?",
+      "O reajuste de janeiro já foi avisado?"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer os números com as fontes?",
+    "s": "Manda RÉGUA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 46,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Pagou ajudante em 2026? Faça isso antes do Ano Novo.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      31
+     ]
+    }
+   },
+   {
+    "t": "Mudou o limite:",
+    "v": {
+     "kind": "bignum",
+     "n": "2.000",
+     "label": "US$ · limite do 1099-NEC para pagamentos de 2026 · antes era US$ 600"
+    }
+   },
+   {
+    "t": "Primeiro passo: some quanto você pagou para cada ajudante no ano."
+   },
+   {
+    "t": "Monte a pasta de cada uma:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Total pago em 2026",
+      "W-9 assinado",
+      "Comprovantes de pagamento"
+     ]
+    }
+   },
+   {
+    "t": "1099 é só informe. Não define se a pessoa é autônoma. Essa dúvida é com seu contador."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist completo?",
+    "s": "Manda PASTA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 46,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "O cliente não vai se mudar. Vai reformar.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "7,23%",
+     "label": "hipoteca de 30 anos em 10/12 · 6,22% há um ano (Freddie Mac)"
+    }
+   },
+   {
+    "t": "Com juro alto, quem tem casa fica nela. E mexe no que incomoda:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Cozinha"
+      },
+      {
+       "icon": "tool",
+       "label": "Banheiro"
+      },
+      {
+       "icon": "shield",
+       "label": "Porão"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Outubro, segundo o Census:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Casa nova",
+       "text": "Gasto caiu 1,2%."
+      },
+      {
+       "icon": "tool",
+       "title": "Residencial total",
+       "text": "Subiu 3,1%, puxado por reforma (Reuters).",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Esse cliente procura direto:",
+    "v": {
+     "kind": "search",
+     "query": "kitchen remodel near me",
+     "results": [
+      {
+       "name": "Sua empresa",
+       "stars": 5,
+       "meta": "Remodeling · fotos de obra",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Quem fala direto com o homeowner pega essa obra sem dividir margem com GC."
+   },
+   {
+    "t": "cta",
+    "h": "Quer 3 ideias de anúncio para cliente direto?",
+    "s": "Manda MUDANÇA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 47,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "2027 vai crescer. Mas não do jeito que você imagina.",
+    "s": "",
+    "v": {
+     "kind": "bignum",
+     "n": "53",
+     "label": "índice de reforma da NARI · acima de 50 = mercado crescendo"
+    }
+   },
+   {
+    "t": "Segundo a NARI, o crescimento de 2027 deve vir mais de preço do que de mais obras."
+   },
+   {
+    "t": "E tem outro aperto:",
+    "v": {
+     "kind": "bignum",
+     "n": "41%",
+     "label": "dos entrevistados dizem que ficou mais difícil contratar instalador e ajudante (NARI)"
+    }
+   },
+   {
+    "t": "Tradução: pouca obra nova entrando e equipe mais cara.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "search",
+       "title": "Esperar obra nova",
+       "text": "Disputa o mesmo cliente com mais gente."
+      },
+      {
+       "icon": "phone",
+       "title": "Cuidar de quem já pediu",
+       "text": "Follow-up, preço revisto, agenda de janeiro.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de janeiro:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Revise o preço de 2027 com o custo da equipe",
+      "Liste os orçamentos de 2026 sem resposta",
+      "Separe fotos de obra para o perfil"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o resumo da previsão?",
+    "s": "Manda ÍNDICE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 47,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Seu site perdeu visita essa semana? Calma antes de mudar tudo.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "SEARCH CONSOLE",
+       "time": "ex.",
+       "text": "Cliques pela sua marca: queda"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Atualização de spam do Google: 8 e 9 de dezembro. Já terminou.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "days": 31,
+     "marked": [
+      8,
+      9
+     ]
+    }
+   },
+   {
+    "t": "A atualização principal de dezembro foi anunciada. Até 12/12, não tinha começado."
+   },
+   {
+    "t": "Desde 5/12, o Search Console conta “busca pela sua marca” de outro jeito:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "search",
+       "title": "Parece queda",
+       "text": "O número filtrado por marca caiu."
+      },
+      {
+       "icon": "check",
+       "title": "É contagem",
+       "text": "Mudou a regra, não o seu site.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que fazer agora:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Anote os números de hoje",
+      "Não apague páginas",
+      "Não crie 50 páginas de cidade copiadas"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer que eu confira seu site com você?",
+    "s": "Manda QUEDA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 48,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Imagine abrir janeiro com a agenda cheia de limpeza pós-festa.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro de 2027",
+     "days": 31,
+     "marked": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   {
+    "t": "Depois das festas, a casa fica com marca de tudo:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Cozinha"
+      },
+      {
+       "icon": "check",
+       "label": "Piso"
+      },
+      {
+       "icon": "star",
+       "label": "Banheiro de visita"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Quem recebeu visita no Natal já está pensando nisso. Ofereça antes que ela procure outra."
+   },
+   {
+    "t": "Mande para as clientes atuais:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Jen! After the holidays, would you like a deep clean? I have Jan 2 or Jan 5 open.",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Jan 5 please!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Para a oferta funcionar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Clientes atuais primeiro",
+      "Duas datas, não “quando quiser”",
+      "Diga o que entra no deep clean"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta em inglês?",
+    "s": "Manda BRILHO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 48,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Caiu na caixa postal. O cliente ligou para o próximo.",
+    "s": "",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "CHAMADA PERDIDA",
+       "time": "10:14",
+       "text": "Número desconhecido · ex."
+      },
+      {
+       "app": "CHAMADA PERDIDA",
+       "time": "10:31",
+       "text": "Número desconhecido · ex.",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Na obra, com a mão ocupada, ninguém atende. É normal. Perder o cliente não precisa ser."
+   },
+   {
+    "t": "Deixe uma resposta automática por texto para chamada perdida:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi! This is [nome] from [empresa]. I'm on a job site right now. What do you need help with? I'll call you back within the hour.",
+       "time": "SMS automático · ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "A diferença:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Sem resposta",
+       "text": "O cliente liga para o próximo da lista."
+      },
+      {
+       "icon": "phone",
+       "title": "Texto na hora",
+       "text": "Ele sabe que você viu e espera.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Configure hoje:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Resposta automática para chamada perdida",
+      "Caixa postal com o nome da empresa",
+      "Um horário fixo do dia para retornar"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o texto pronto em inglês?",
+    "s": "Manda RECADO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 49,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Seu orçamento chega com 1 preço. O do concorrente, com 3 opções.",
+    "s": "",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "tool",
+       "title": "1 preço",
+       "text": "Sim ou não."
+      },
+      {
+       "icon": "check",
+       "title": "3 opções",
+       "text": "Qual delas?",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Com um preço só, a pergunta do cliente é “faço ou não faço?”."
+   },
+   {
+    "t": "Com 3 opções, a pergunta vira “qual eu faço?”:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Básica: o essencial resolvido",
+      "Recomendada: o que você faria na sua casa",
+      "Completa: com os upgrades"
+     ]
+    }
+   },
+   {
+    "t": "E a conversa muda:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "What's the difference between option 2 and 3?",
+       "time": "ex."
+      },
+      {
+       "text": "Option 3 adds a new vanity and tile up to the ceiling. Option 2 keeps your vanity.",
+       "time": "ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Com juro alto, a opção menor fecha a obra que o preço único perderia."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o modelo de orçamento em 3 opções?",
+    "s": "Manda TRÊS no direct"
+   }
+  ]
+ },
+ {
+  "dia": 49,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "A limpeza de fim de ano pode virar cliente fixa em janeiro.",
+    "s": "",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro de 2027",
+     "days": 31,
+     "marked": [
+      8,
+      22
+     ]
+    }
+   },
+   {
+    "t": "Muita cliente nova chama só para antes ou depois das festas."
+   },
+   {
+    "t": "Duas formas de terminar o serviço:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "star",
+       "title": "Limpeza única",
+       "text": "Você limpa, recebe e ela some."
+      },
+      {
+       "icon": "heart",
+       "title": "Proposta de plano",
+       "text": "A mesma data, a cada 2 semanas.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "No dia do serviço, mande:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Thanks, Lisa! Want me to keep this every other Friday starting in January?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Yes, let's do it.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Para a proposta:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Faça no dia do serviço",
+      "Ofereça um dia fixo",
+      "Mande o preço do plano por escrito"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta?",
+    "s": "Manda RECORRENTE no direct"
+   }
+  ]
+ }
+]
