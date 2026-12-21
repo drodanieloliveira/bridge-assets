@@ -1,0 +1,1141 @@
+[
+ {
+  "dia": 50,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "O Instagram vai saber mais da sua cliente do que você.",
+    "s": "O que muda no anúncio em 2027",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "META",
+       "time": "18/12",
+       "text": "Interests: a IA Muse resume interesses e compartilha com Instagram e Facebook"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Desde 18/12, a Meta lança o “Interests”: a IA Muse resume interesses e preferências de compra do usuário.",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "label": "Interesses"
+      },
+      {
+       "icon": "search",
+       "label": "Compras"
+      },
+      {
+       "icon": "phone",
+       "label": "Instagram"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Quando: a Meta diz que não usa isso para anúncio antes de 31 de março.",
+    "v": {
+     "kind": "calendar",
+     "month": "Março 2027",
+     "marked": [
+      31
+     ]
+    }
+   },
+   {
+    "t": "O anúncio vai ser mostrado mais por interesse e menos pelo filtro que você escolhe.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "check",
+       "title": "Antes",
+       "text": "Você escolhe idade, cidade, interesse."
+      },
+      {
+       "icon": "star",
+       "title": "Agora",
+       "text": "A Meta decide quem quer o que você oferece.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que você controla:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Serviço + cidade no anúncio (ex.: “weekly cleaning in Framingham”)",
+      "Fotos reais do seu trabalho",
+      "Perfil dizendo para quem você limpa"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist do anúncio?",
+    "s": "Manda INTERESSE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 50,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Seu caixa aperta todo fevereiro? Não é azar. É calendário.",
+    "s": "Dados de mais de 46 mil contractors",
+    "v": {
+     "kind": "calendar",
+     "month": "Fevereiro",
+     "days": 28,
+     "marked": [
+      2,
+      9,
+      16,
+      23
+     ]
+    }
+   },
+   {
+    "t": "Dezembro: 30% menos orçamentos enviados que num mês típico (Joist).",
+    "v": {
+     "kind": "bignum",
+     "n": "−30%",
+     "label": "orçamentos em dezembro vs. mês típico · Joist, dez/2026"
+    }
+   },
+   {
+    "t": "Menos orçamento agora vira menos pagamento depois. Fevereiro é o mês mais fraco: 21% abaixo de outubro.",
+    "v": {
+     "kind": "bignum",
+     "n": "−21%",
+     "label": "pagamentos em fevereiro vs. outubro · Joist"
+    }
+   },
+   {
+    "t": "E no Nordeste a primavera chega forte: de fevereiro para março, orçamentos sobem 89% em NJ e 86% em MA.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "NJ",
+       "text": "+89% de orçamentos de fev. para mar."
+      },
+      {
+       "icon": "home",
+       "title": "MA",
+       "text": "+86% de orçamentos de fev. para mar.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Dezembro é mês de:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Cobrar quem te deve",
+      "Ligar para orçamento parado",
+      "Oferecer obra interna",
+      "Separar caixa para fevereiro"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a lista de dezembro?",
+    "s": "Manda CALENDÁRIO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 51,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Chuva e vento na semana do Natal. Sua obra vai ficar aberta?",
+    "s": "Antes de parar para o feriado",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "PREVISÃO",
+       "time": "22–24/12",
+       "text": "Norte da FL: tempestades com risco de tornado no Panhandle"
+      },
+      {
+       "app": "PREVISÃO",
+       "time": "23–24/12",
+       "text": "MA e CT: chuva forte e vento na véspera de Natal",
+       "dim": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Norte da Flórida: 3 a 5 polegadas de chuva no oeste do Panhandle (NWS, via Tallahassee Democrat). Em CT, quinta é “First Alert Weather Day”.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "marked": [
+      22,
+      23,
+      24
+     ]
+    }
+   },
+   {
+    "t": "Antes de fechar a obra:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Lona no que está aberto",
+      "Material solto amarrado ou guardado",
+      "Calha e ralo livres",
+      "Foto de como ficou"
+     ]
+    }
+   },
+   {
+    "t": "Manhã de Natal: geada provável no interior do Panhandle. Avise o cliente sobre cano exposto.",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Cano exposto"
+      },
+      {
+       "icon": "shield",
+       "label": "Obra coberta"
+      },
+      {
+       "icon": "clock",
+       "label": "Volta marcada"
+      }
+     ]
+    }
+   },
+   {
+    "t": "E mande hoje, por texto:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Mark! Storm coming this week. The site is covered and secured. I'll check on it Friday and send you photos.",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Thanks, really appreciate it!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o checklist da obra parada?",
+    "s": "Manda LONA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 51,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "1º de janeiro: a folha da sua ajudante em NJ muda.",
+    "s": "Confere o primeiro holerite de 2027",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro 2027",
+     "marked": [
+      1
+     ]
+    }
+   },
+   {
+    "t": "Salário mínimo em New Jersey a partir de 1º/1/2027 (NJ Dept. of Labor):",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "tool",
+       "title": "US$ 16,48",
+       "text": "por hora — regra geral"
+      },
+      {
+       "icon": "home",
+       "title": "US$ 16,25",
+       "text": "por hora — menos de 6 funcionários e sazonal",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Os descontos de TDI (incapacidade temporária) e FLI (licença familiar) também mudam em janeiro.",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shield",
+       "label": "TDI"
+      },
+      {
+       "icon": "heart",
+       "label": "FLI"
+      },
+      {
+       "icon": "check",
+       "label": "Confira em nj.gov/labor"
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que fazer:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Pedir ao contador ou sistema de folha para atualizar",
+      "Conferir o primeiro holerite de janeiro",
+      "Colocar essa conta no preço de 2027"
+     ]
+    }
+   },
+   {
+    "t": "Pedágio da Turnpike e da Parkway também sobe 3% em janeiro. Entra no custo de deslocamento."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o resumo para o contador?",
+    "s": "Manda CONTRACHEQUE no direct"
+   }
+  ]
+ },
+ {
+  "dia": 52,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "A Meta quer saber quem você é.",
+    "s": "Seu impulsionamento pode travar em janeiro",
+    "v": {
+     "kind": "notif",
+     "items": [
+      {
+       "app": "AVISO · EX.",
+       "time": "agora",
+       "text": "Entrega limitada até a verificação da conta"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Meta: a meta é 90% da receita de anúncios vindo de anunciantes verificados até o fim de 2026.",
+    "v": {
+     "kind": "bignum",
+     "n": "90%",
+     "label": "meta de receita de anunciante verificado · eMarketer, mar/2026"
+    }
+   },
+   {
+    "t": "Em novembro, anunciantes relataram aviso de entrega limitada até verificar. É relato, a Meta não confirmou.",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Meu impulsionamento parou de entregar do nada…",
+       "time": "ex."
+      },
+      {
+       "text": "Olhou se a conta pede verificação?",
+       "time": "ex.",
+       "me": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Onde olhar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Central de Contas",
+      "Configurações da empresa",
+      "Verificação: o que está pendente"
+     ]
+    }
+   },
+   {
+    "t": "Faça antes de janeiro. Na volta das festas, você vai precisar do anúncio rodando.",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro 2027",
+     "marked": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer ver onde verificar?",
+    "s": "Manda VERIFICADA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 52,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Você orçou com o preço de 2025. Vai comprar com o de 2027.",
+    "s": "Quem paga a diferença?",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "tool",
+       "title": "Planilha velha",
+       "text": "Preço de material de um ano atrás."
+      },
+      {
+       "icon": "check",
+       "title": "Planilha nova",
+       "text": "Preço de hoje, revisado.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Material de construção residencial subiu todos os meses de 2026 (NAHB, 15/12).",
+    "v": {
+     "kind": "bignum",
+     "n": "12/12",
+     "label": "meses com alta em 2026 · NAHB"
+    }
+   },
+   {
+    "t": "Em 12 meses:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Compensado +22%"
+      },
+      {
+       "icon": "tool",
+       "label": "Fio de cobre +18,7%"
+      },
+      {
+       "icon": "shield",
+       "label": "Cano de metal +15,1%"
+      }
+     ]
+    }
+   },
+   {
+    "t": "E serviço de trade subiu 14,9%. Seu sub também vai cobrar mais.",
+    "v": {
+     "kind": "bignum",
+     "n": "+14,9%",
+     "label": "serviços de trade em 12 meses · NAHB"
+    }
+   },
+   {
+    "t": "Antes do primeiro orçamento de 2027:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Preço de material atualizado",
+      "Valor do sub revisado",
+      "Margem conferida linha por linha"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a lista do que revisar?",
+    "s": "Manda PRANCHA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 53,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "O Google mudou onde o seu anúncio aparece.",
+    "s": "Agora ele entra na resposta da IA",
+    "v": {
+     "kind": "search",
+     "query": "kitchen remodel near me",
+     "results": [
+      {
+       "name": "Resposta da IA",
+       "stars": 0,
+       "meta": "resumo com opções"
+      },
+      {
+       "name": "Patrocinado · seusite.com",
+       "stars": 5,
+       "meta": "anúncio com endereço do site",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Palavra exata e de frase agora podem aparecer no AI Mode e nos AI Overviews, quando a busca tem intenção de compra.",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "search",
+       "label": "Busca"
+      },
+      {
+       "icon": "star",
+       "label": "Resposta da IA"
+      },
+      {
+       "icon": "pin",
+       "label": "Seu anúncio"
+      }
+     ]
+    }
+   },
+   {
+    "t": "E o anúncio no AI Mode passou a mostrar o endereço do site (Search Engine Land, 15/12)."
+   },
+   {
+    "t": "Site genérico perde clique. Uma página por serviço:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Genérica",
+       "text": "“We do everything”"
+      },
+      {
+       "icon": "check",
+       "title": "Específica",
+       "text": "“Kitchen remodel in [cidade]”",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Revise hoje:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Palavras com serviço + cidade",
+      "Página de destino do serviço",
+      "Telefone visível no topo"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer que eu olhe a sua página?",
+    "s": "Manda PÁGINA no direct"
+   }
+  ]
+ },
+ {
+  "dia": 53,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Você dirigiu o ano todo. Tem prova?",
+    "s": "Milhas de 2026, antes de 31/12",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Casa 1"
+      },
+      {
+       "icon": "pin",
+       "label": "Casa 2"
+      },
+      {
+       "icon": "home",
+       "label": "Casa 3"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Em 2026 o IRS usou dois valores para milha de negócio:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "72,5 ¢",
+       "text": "por milha, de janeiro a junho"
+      },
+      {
+       "icon": "clock",
+       "title": "76 ¢",
+       "text": "por milha, de julho a dezembro",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Sem registro, não vale. Cada viagem precisa de:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Data",
+      "De onde, para onde",
+      "Milhas",
+      "Motivo (qual cliente)"
+     ]
+    }
+   },
+   {
+    "t": "Monte agora com o que você já tem:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "label": "Agenda do celular"
+      },
+      {
+       "icon": "pin",
+       "label": "Histórico do Maps"
+      },
+      {
+       "icon": "check",
+       "label": "Recibos de gasolina"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Leve ao contador antes de 31/12. Ele decide se usa milhagem ou gasto real.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "marked": [
+      31
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a planilha de milhas?",
+    "s": "Manda QUILÔMETRO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 54,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Feliz Natal. Hoje, uma mensagem que não pede nada.",
+    "s": "Para as clientes que ficaram com você",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "label": "Obrigada"
+      },
+      {
+       "icon": "home",
+       "label": "Cada casa"
+      },
+      {
+       "icon": "star",
+       "label": "2026"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Mensagem de fim de ano que vira oferta parece cobrança. A de hoje é só obrigado."
+   },
+   {
+    "t": "Mande para as fixas, por texto:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Merry Christmas, Linda! Thank you for trusting me with your home this year. Enjoy the holidays with your family!",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Merry Christmas! We love having you!",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de mandar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Nome da cliente, não “Dear client”",
+      "Uma frase sobre a casa ou a família dela",
+      "Sem preço, sem agenda, sem link"
+     ]
+    }
+   },
+   {
+    "t": "A agenda de janeiro fica para outro dia. Hoje é relacionamento.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Hoje",
+       "text": "Obrigado."
+      },
+      {
+       "icon": "check",
+       "title": "Semana que vem",
+       "text": "Agenda de janeiro.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta?",
+    "s": "Manda GRATIDÃO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 54,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "2027 não vai ter onda de reforma.",
+    "s": "Vai ter quem foi atrás do cliente",
+    "v": {
+     "kind": "bignum",
+     "n": "1,5%",
+     "label": "crescimento anual previsto do gasto com reforma · Harvard JCHS"
+    }
+   },
+   {
+    "t": "Harvard (LIRA): gasto com reforma em torno de US$ 525 bilhões por ano até o 3º trimestre de 2027."
+   },
+   {
+    "t": "Esperar a onda ou ir atrás?",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Esperando",
+       "text": "Depende do GC, aceita o preço dele, recebe quando ele quer."
+      },
+      {
+       "icon": "home",
+       "title": "Indo atrás",
+       "text": "Cliente direto, preço seu, agenda sua.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O cliente mais perto é o vizinho da obra:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Carta para as casas da rua",
+      "Placa no quintal, onde for permitido",
+      "Antes e depois no perfil do Google"
+     ]
+    }
+   },
+   {
+    "t": "Cada obra entregue: um review e uma rua inteira que viu seu caminhão.",
+    "v": {
+     "kind": "stars",
+     "score": "Review",
+     "label": "peça no dia da entrega"
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer o modelo de carta?",
+    "s": "Manda VIZINHO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 55,
+  "slot": "manha",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Lá fora está frio. Dentro de casa tem obra.",
+    "s": "O que vender em janeiro",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "home",
+       "label": "Banheiro"
+      },
+      {
+       "icon": "tool",
+       "label": "Porão"
+      },
+      {
+       "icon": "check",
+       "label": "Piso e pintura"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Obra externa para no inverno. A agenda não precisa parar junto.",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Externa",
+       "text": "Deck, telhado, siding: espera a primavera."
+      },
+      {
+       "icon": "home",
+       "title": "Interna",
+       "text": "Banheiro, porão, piso: dá para fazer agora.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Quem compra primeiro: quem já te contratou e confia em você.",
+    "v": {
+     "kind": "stars",
+     "score": "Cliente antigo",
+     "label": "já conhece o seu trabalho"
+    }
+   },
+   {
+    "t": "Mande por texto:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi Tom! I have openings in January for indoor projects: bathrooms, basements, flooring. Anything on your list?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Actually, the basement. Can you come take a look?",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Antes de mandar:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Lista de clientes dos últimos 2 anos",
+      "Fotos de obras internas no perfil",
+      "Datas livres de janeiro"
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a mensagem pronta?",
+    "s": "Manda PORÃO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 55,
+  "slot": "noite",
+  "avatar": "Cleaning",
+  "theme": "gold",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Tem ajudante na folha em Massachusetts? Janeiro muda o desconto.",
+    "s": "PFML em 1º/1/2027",
+    "v": {
+     "kind": "calendar",
+     "month": "Janeiro 2027",
+     "marked": [
+      1
+     ]
+    }
+   },
+   {
+    "t": "O total do PFML continua 0,88% do salário. O que muda é a divisão entre licença médica e familiar.",
+    "v": {
+     "kind": "bignum",
+     "n": "0,88%",
+     "label": "total do PFML · mass.gov"
+    }
+   },
+   {
+    "t": "Empresa com menos de 25 pessoas cobertas:",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "home",
+       "title": "Empregador",
+       "text": "Sem contribuição obrigatória."
+      },
+      {
+       "icon": "check",
+       "title": "Funcionária",
+       "text": "Pode ter descontado a parte dela.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "O que fazer:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Pedir ao contador para atualizar a folha",
+      "Conferir o primeiro holerite de janeiro",
+      "Conferir a calculadora no mass.gov"
+     ]
+    }
+   },
+   {
+    "t": "Isto não é orientação fiscal. Quem decide o desconto certo é o seu contador ou o sistema de folha."
+   },
+   {
+    "t": "cta",
+    "h": "Quer o resumo para o contador?",
+    "s": "Manda DESCONTADO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 56,
+  "slot": "manha",
+  "avatar": "Cleaning",
+  "theme": "navy",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Em 2027, diga não para um tipo de cliente.",
+    "s": "Agenda cheia não é agenda boa",
+    "v": {
+     "kind": "split",
+     "cols": [
+      {
+       "icon": "clock",
+       "title": "Agenda cheia",
+       "text": "Aceita tudo, roda a cidade toda."
+      },
+      {
+       "icon": "star",
+       "title": "Agenda boa",
+       "text": "Cliente fixa, perto, que valoriza.",
+       "hl": true
+      }
+     ]
+    }
+   },
+   {
+    "t": "Olhe 2026 e anote: qual cliente te deu mais trabalho do que dinheiro?",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Cancela em cima da hora",
+      "Fica longe da sua rota",
+      "Pede desconto toda vez"
+     ]
+    }
+   },
+   {
+    "t": "Agora a sua cliente ideal:",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "pin",
+       "label": "Perto da rota"
+      },
+      {
+       "icon": "clock",
+       "label": "Semanal ou quinzenal"
+      },
+      {
+       "icon": "heart",
+       "label": "Valoriza o serviço"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Pergunte antes de agendar:",
+    "v": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "text": "Hi! What's your address, and are you looking for weekly or biweekly cleaning?",
+       "time": "SMS · ex.",
+       "me": true
+      },
+      {
+       "text": "Biweekly, in Natick.",
+       "time": "ex."
+      }
+     ]
+    }
+   },
+   {
+    "t": "Dizer não para uma cliente abre espaço para a certa."
+   },
+   {
+    "t": "cta",
+    "h": "Quer as perguntas para filtrar?",
+    "s": "Manda SELEÇÃO no direct"
+   }
+  ]
+ },
+ {
+  "dia": 56,
+  "slot": "noite",
+  "avatar": "Construção",
+  "theme": "cream",
+  "slides": [
+   {
+    "t": "capa",
+    "h": "Quantos orçamentos você mandou em 2026?",
+    "s": "Se não sabe, comece por aqui",
+    "v": {
+     "kind": "bignum",
+     "n": "?",
+     "label": "orçamentos enviados em 2026"
+    }
+   },
+   {
+    "t": "Plano de 2027 sem número de 2026 é chute."
+   },
+   {
+    "t": "Três números, tirados do seu celular e do seu e-mail:",
+    "v": {
+     "kind": "checklist",
+     "items": [
+      "Orçamentos enviados",
+      "Orçamentos fechados",
+      "De onde veio cada cliente"
+     ]
+    }
+   },
+   {
+    "t": "De onde veio cada obra?",
+    "v": {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "search",
+       "label": "Google"
+      },
+      {
+       "icon": "heart",
+       "label": "Indicação"
+      },
+      {
+       "icon": "tool",
+       "label": "GC"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Separe uma hora nesta semana e preencha.",
+    "v": {
+     "kind": "calendar",
+     "month": "Dezembro",
+     "marked": [
+      28,
+      29,
+      30
+     ]
+    }
+   },
+   {
+    "t": "cta",
+    "h": "Quer a planilha de 1 página?",
+    "s": "Manda PLACAR no direct"
+   }
+  ]
+ }
+]
